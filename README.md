@@ -15,9 +15,6 @@
 <a href="https://linecodesx.vercel.app/">
   <img src="https://img.shields.io/badge/Portfolio-20232B?style=flat-square&logo=vercel&logoColor=A5B4FC" alt="Portfolio"/>
 </a>
-<a href="https://github.com/linecodesxx">
-  <img src="https://img.shields.io/badge/GitHub-20232B?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
-</a>
 <a href="https://t.me/linecodesx">
   <img src="https://img.shields.io/badge/Telegram-20232B?style=flat-square&logo=telegram&logoColor=white" alt="Telegram"/>
 </a>
